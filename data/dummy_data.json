@@ -1,0 +1,62 @@
+[
+  {
+    "interaction_id": "int-001",
+    "account_number": "123456789",
+    "timestamp": "2025-11-05T14:32:00Z",
+    "channel": "voice",
+    "reason": "billing",
+    "solution": "invoice resent",
+    "summary": "TEST: Resumen modificado desde fuera de Docker..",
+    "agent_id": "ag-01"
+  },
+  {
+    "interaction_id": "int-002",
+    "account_number": "123456789",
+    "timestamp": "2025-11-06T09:15:00Z",
+    "channel": "chat",
+    "reason": "tech_support",
+    "solution": "reset password",
+    "summary": "User couldn't login.",
+    "agent_id": "ag-02"
+  },
+  {
+    "interaction_id": "int-003",
+    "account_number": "123456789",
+    "timestamp": "2025-11-07T10:00:00Z",
+    "channel": "email",
+    "reason": "cancellation",
+    "solution": "retention offer",
+    "summary": "Customer wanted to cancel, offered discount.",
+    "agent_id": "ag-01"
+  },
+  {
+    "interaction_id": "int-004",
+    "account_number": "987654321",
+    "timestamp": "2025-11-05T11:00:00Z",
+    "channel": "voice",
+    "reason": "billing",
+    "solution": "payment made",
+    "summary": "Payment confirmation.",
+    "agent_id": "ag-03"
+  },
+  {
+    "interaction_id": "int-999",
+    "account_number": "123456789",
+    "timestamp": "2025-12-01T10:00:00Z",
+    "channel": "whatsapp",
+    "reason": "technical support",
+    "solution": "reboot modem",
+    "summary": "NUEVO REGISTRO: Cliente reportó internet lento, se reinició módem.",
+    "agent_id": "ag-99"
+  },
+  {
+    "interaction_id": "int-100",
+    "account_number": "123456789",
+    "timestamp": "2025-12-01T10:00:00Z",
+    "channel": "whatsapp",
+    "reason": "technical support",
+    "solution": "reboot modem",
+    "summary": "NUEVO REGISTRO: Cliente reportó internet lento, se reinició módem.",
+    "agent_id": "ag-99"
+  }
+]

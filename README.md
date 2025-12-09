@@ -1,8 +1,8 @@
 # Interactions API (Decoupled Implementation)
 
-[cite_start]Este proyecto es una implementación funcional mínima de la API de Historial de Interacciones de Clientes, basada en los requerimientos del desafío técnico[cite: 28, 115].
+Este proyecto es una implementación funcional mínima de la API de Historial de Interacciones de Clientes, basada en los requerimientos del desafío técnico.
 
-[cite_start]La solución utiliza una arquitectura desacoplada donde el proceso de ingesta de datos (Batch Flow) está separado del servidor de la API, utilizando Docker Volumes para la persistencia de datos.
+La solución utiliza una arquitectura desacoplada donde el proceso de ingesta de datos (Batch Flow) está separado del servidor de la API, utilizando Docker Volumes para la persistencia de datos.
 
 ## Tecnologías Utilizadas
 
